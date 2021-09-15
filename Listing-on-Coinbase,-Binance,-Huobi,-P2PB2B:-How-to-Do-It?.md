@@ -12,6 +12,7 @@ Additionally, you can find out if the contact you’re speaking with is part of 
 As Binance is focused on listing high-quality tokens and making crypto more accessible, coin/token listings are strict and demanding. For that reason, new projects may find it tough to get listed there, since they may be required to have an active community, disclose all details of their project (including financial information), and provide high liquidity for their token.
 ## Listing on P2PB2B
 ![](https://guestpostbox.com/wp-content/uploads/2021/09/image1.png)
+
 When you are just emerging into the cryptocurrency field, and your coin/token cannot be listed on crypto giants like Binance or Coinbase, take a closer look at [P2PB2B](https://p2pb2b.io/). It's an exchange that's relatively young, but it has already listed more than 400 cryptocurrency projects. Over 900 million dollars are generated on the platform each day and it may boast that 15% of new traders join each month.
 Moreover, the exchange is in charge of selecting projects. P2PB2B also assists new projects with their development, trading, and providing additional services.
 ### What are the requirements for token/coin listing?
