@@ -16,7 +16,7 @@ Your business received one or multiple reviews which are inappropriate or not ju
 
 ### Open Google Maps
 
-First things first: You registered your business; that’s why people can see it in Google Maps. It is important to use the same account (email address) to report the reviews, so the Google employees who delete the review know that you are the business owner. Be sure that you are logged into your account. Now open Google Maps.
+First things first: You registered your business; that’s why people can see it in [Google Maps](https://www.google.com/maps)Google Maps. It is important to use the same account (email address) to report the reviews, so the Google employees who delete the review know that you are the business owner. Be sure that you are logged into your account. Now open Google Maps.
 
 ### Search for your business and the inappropriate review
 
