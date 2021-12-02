@@ -4,7 +4,7 @@ As a business, Google plays an essential part in the marketing plan. Let it be a
 
 ## What are Google reviews?
 
-Before we can start with our step-by-step guide, we need to answer what Google reviews even are. If you are using G[Google](https://github.blog/2009-03-04-keeping-googlebot-happy/) Maps regularly, you might have noticed that all the businesses have their primary information, like address and opening hours, summarized in one place. Here you can also find the Google reviews that anyone can write with their Google account. You will see a rating and a 1 to 5 star summary of all the reviews this company has received.
+Before we can start with our step-by-step guide, we need to answer what Google reviews even are. If you are using [Google](https://github.blog/2009-03-04-keeping-googlebot-happy/) Maps regularly, you might have noticed that all the businesses have their primary information, like address and opening hours, summarized in one place. Here you can also find the Google reviews that anyone can write with their Google account. You will see a rating and a 1 to 5 star summary of all the reviews this company has received.
 
 ## How can Google reviews help or destroy a business?
 
