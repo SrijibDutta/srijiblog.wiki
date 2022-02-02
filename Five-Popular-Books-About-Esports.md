@@ -20,8 +20,11 @@ The author of the book, Zoltan Andrejkovics, has been working as a manager of th
 The book answers the questions:
 
 •	How to become a professional player?
+
 •	Is it possible to make a living from esports?
+
 •	What gaming disciplines are the most popular?
+
 For the last five years esports has experienced a real boom, many people have wanted to become a part of it and to make money from their hobby. The book tells readers how to turn their hobby into earnings.
 
 ## 3. The Book of Esports
