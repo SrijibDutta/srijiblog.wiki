@@ -41,6 +41,7 @@ William Collis’ book thoroughly tells us about the main stages of the developm
 The book tells about the evolution of esports from its inception to our days. The authors of the books are competent authorities:
 
 •	Danny "zonic" Sørensen is a professional player and legendary coach of [Astralis CS:GO team](https://egamersworld.com/counterstrike/team/astralis-SytRxZXigK9G);
+
 •	Markus Bernsen is a correspondent of the Dutch newspaper Weekendavisen in Washington. He runs columns about technologies, economics, and politics.
 
 The authors spill the beans of what is happening behind the curtains of Counter Strike. They tell about moments that are usually not seen by the audience. They offer their readers to take a look at the game and esports competition from a different angle. Danny tells about nuances of preparation for esports competition, secrets of successful gamers, and teaches how to achieve success.
