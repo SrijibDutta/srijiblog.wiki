@@ -7,7 +7,7 @@ The value of an electronic health record (EHR) to a hospital is frequently under
   
 ## How Patient Experience improves by EHR and HIS Integration? 
   
-The greatest electronic health records (EHRs) in healthcare nowadays contain a patient portal. Customer service, billing, and Health information exchange will all be different with patient portals. Patient portals enable the healthcare industry to be more open and provide people more access to information by providing a secure site for patients to study health data, test results, and communicate directly with medical professionals. 
+The greatest electronic health records (EHRs) in healthcare nowadays contain a patient portal. Customer service, billing, and [Health information exchange](https://carealign.ai/hie/) will all be different with patient portals. Patient portals enable the healthcare industry to be more open and provide people more access to information by providing a secure site for patients to study health data, test results, and communicate directly with medical professionals. 
   
 Regulations and rules exist in the healthcare industry to safeguard patients' rights. Many individuals are unaware that electronic medical records require strong security measures to keep your data safe. 
   
