@@ -41,9 +41,10 @@ E-Cigarette mods often aim at the battery power and vapor creation. They allow v
 
 ## How can These Mods Help?
 
-Modders and the e-cigarette manufacturers are already working on modifications that could help prevent e-cigarette addiction and misuse. For example, the company [JUUL is experimenting](https://www.ft.com/content/a66e527a-b505-11e9-bec9-fdcab53d6959) with integrated Geofencing technology for their vapes. They require user authentication and can be programmed to prevent e-cigarettes from being activated within certain areas, for example on school grounds. This way, a software upgrade and modifications could lead to protecting children more effectively.
+Modders and the e-cigarette manufacturers are already working on modifications that could help prevent e-cigarette addiction and misuse. For example, the company [JUUL is experimenting](https://www.ft.com/content/a66e527a-b505-11e9-bec9-fdcab53d6959) with integrated Geofencing technology for their vapes. T**hey require user authentication and can be programmed to prevent e-cigarettes from being activated within certain areas, for example on school grounds.** This way, a software upgrade and modifications could lead to protecting children more effectively.
 
 ## Conclusion
 
 Like any microprocessor operated device, e-cigarettes can be modified. In the past, these hard- and software changes have often aimed at the pen’s performance. It allowed users to create a longer lasting charge or to make the e-cigarette create more impressive vapor clouds. 
+
 However, software changes such as Geofencing tech have shown how the customization can be used to restrict the usage of a vape and protect an e-cigarette from reaching the wrong hands. This kind of technology, and potential implementation of AI controllers, leave us with a variety of options when it comes to help people quit and protect themselves from smoking.
