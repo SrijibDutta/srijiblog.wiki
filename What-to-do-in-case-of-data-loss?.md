@@ -14,7 +14,7 @@ However, data loss is not always caused by hardware failure. In many cases, huma
 Even a few simple measures help to drastically reduce the probability of data loss.
 -	Regular backup
 -	Safe shutdown 
--	Up-to-date security software
+-	Up-to-date [security](https://github.com/features/security) software
 -	Logging off USB storage devices
 -	Personal security precautions
 -	No exposure to heat 
