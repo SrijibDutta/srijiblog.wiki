@@ -46,7 +46,7 @@ Do not expose the hard disk to extreme heat. So do not put the notebook or the U
 
 ## No exposure to shocks
 
-Do not subject mobile hard disks, such as those installed in notebooks, MP3 players and USB disks, to unnecessary shocks.
+Do not subject mobile hard disks, such as those installed in notebooks, MP3 players, and USB disks, to unnecessary shocks.
 Steps to Take When Data Loss Occurs
 
 In case you have lost your data, there are a few things you can do to avoid further data loss at least.
@@ -69,7 +69,7 @@ Disconnect your affected disk from the power supply. This includes USB connectio
  
 ## Data recovery company
 
-If you don't have expert knowledge, then play it safe and let professionals recover your data. Pick your data recovery company and send your data  arrier safely packed to them.
+If you don't have expert knowledge, then play it safe and let professionals recover your data. Pick your [data recovery company](www.recoverylab-datenrettung.de) and send your data arrier safely packed to them.
 
 ## Conclusion - Data recovery is possible
 
