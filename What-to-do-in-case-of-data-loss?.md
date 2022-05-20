@@ -69,7 +69,7 @@ Disconnect your affected disk from the power supply. This includes USB connectio
  
 ## Data recovery company
 
-If you don't have expert knowledge, then play it safe and let professionals recover your data. Pick your [data recovery company](www.recoverylab-datenrettung.de) and send your data arrier safely packed to them.
+If you don't have expert knowledge, then play it safe and let professionals recover your data. Pick your [data recovery company](https://www.recoverylab-datenrettung.de) and send your data arrier safely packed to them.
 
 ## Conclusion - Data recovery is possible
 
