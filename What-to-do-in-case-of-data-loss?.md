@@ -1,4 +1,4 @@
-For many users, the topic of data recovery or [Datenrettung](https://www.recoverylab-datenrettung.de/) as you would say in German is initially associated with serious damage to storage devices, servers or notebooks, resulting from fire, water or fall damage. Certainly, these are damages that also apply, but more common are data losses caused by accidental or mistaken deletion of files, folders or complete partitions. 
+For many users, the topic of data recovery as you would say in German is initially associated with serious damage to storage devices, servers or notebooks, resulting from fire, water or fall damage. Certainly, these are damages that also apply, but more common are data losses caused by accidental or mistaken deletion of files, folders or complete partitions. 
 
 ## What Is Data Recovery And How Does It Work?
 
