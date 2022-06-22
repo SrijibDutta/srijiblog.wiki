@@ -22,7 +22,7 @@ Staring into a black code editor without a single thought on what to do is one o
 
 According to [Forbes](https://www.forbes.com/sites/bernardmarr/2022/06/15/developing-the-most-in-demand-skills-for-the-future-of-work/?sh=157d35feb977), the industry is skyrocketing, so it’s really impossible to know everything. But regular upgrading skills and studying quality resources will definitely benefit. Of course, this applies to any area, but some industries develop faster than others. Concentrate on what you already know and try to widen your skills.
 
-https://www.crazyspeedtech.com/wp-content/uploads/2022/06/Computer_Programmer1920X10180-300x169.jpeg
+![](https://www.crazyspeedtech.com/wp-content/uploads/2022/06/Computer_Programmer1920X10180-300x169.jpeg)
 
 ## Do Not Feel Shy to Ask for Help
 
