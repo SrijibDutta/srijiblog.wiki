@@ -3,7 +3,8 @@ Software development is an incredibly demanded niche, and it’s hard to imagine
 ## Build a Solid Foundation First
 
 This will probably be unique advice, but I think it's important. If you haven't dealt with math for quite some time before you start programming, it's worth revisiting concepts from algebra. Independently on whether you will be working on a casino site, such as [Dr.Bet](https://dr.bet/), which seems easy, or a huge technical innovation that is meant to change the world. Trying to remember everything from school classes or attending some courses is a great idea for each newcomer.
-![https://www.crazyspeedtech.com/what-makes-a-great-programmer-banner-1536x1024-1/](https://www.crazyspeedtech.com/what-makes-a-great-programmer-banner-1536x1024-1/)
+
+![](https://www.crazyspeedtech.com/wp-content/uploads/2022/06/What-makes-a-great-programmer-banner-1536x1024-1-300x146.jpeg)
 
 ## Start From Some Free Resources
 
