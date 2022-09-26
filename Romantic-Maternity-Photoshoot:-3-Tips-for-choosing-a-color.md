@@ -11,7 +11,7 @@ On the location. Think about what color will harmoniously contrast the surroundi
 An experienced photographer will help with ideas for shots 
 
 Don't worry about how to behave in front of the camera. 
-You can see examples of our work at [www.SantoriniDress.com](https://www.santorinidress.com/photoshoots)to see how things will play out, and we'll take care of the details.
+You can see examples of our work at [www.SantoriniDress.com](https://www.santorinidress.com/photoshoots) to see how things will play out, and we'll take care of the details.
 
 Our photographers will help you build a beautiful shot and tell you how to stand, where to look and what facial expression is best to make.
 So order a romantic photoshoot for a couple, and we'll discuss everything on the spot! 
