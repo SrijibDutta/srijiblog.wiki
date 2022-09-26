@@ -2,7 +2,7 @@ When planning a romantic photo shoot, you should start by choosing an outfit. Th
 
 ## What to focus on when choosing a dress?
  
-On your color type â€“ find out which colors suit you according to the color type, and choose a flying dress for romantic photography, taking into account the indic[at](https://www.santorinidress.com/photoshoots)ed options.
+On your color type â€“ find out which colors suit you according to the color type, and choose a flying dress for romantic photography, taking into account the indicated options.
  
 On the shooting concept. If you have a specific plot, for example, the image of a femme fatale or a romantic princess, you should pay attention to a bright or delicate dress.
  
