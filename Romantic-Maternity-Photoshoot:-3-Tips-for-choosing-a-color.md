@@ -1,4 +1,6 @@
 ![](https://www.crazyspeedtech.com/wp-content/uploads/2022/09/article-maternity-photoshoot.png)
+
+
 When planning a romantic photo shoot, you should start by choosing an outfit. The ideal image is made up of many details. There are no essential and unimportant nuances. Even a minor accessory can either emphasize the beauty of a girl or ruin everything. You will find dozens of flying dresses for pregnancy in our catalogs, so your task is not to get confused and find your perfect outfit.
 
 ## What to focus on when choosing a dress?
