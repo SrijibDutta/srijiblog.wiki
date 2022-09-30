@@ -1,3 +1,4 @@
+![](https://www.crazyspeedtech.com/wp-content/uploads/2022/09/article-maternity-photoshoot.png)
 When planning a romantic photo shoot, you should start by choosing an outfit. The ideal image is made up of many details. There are no essential and unimportant nuances. Even a minor accessory can either emphasize the beauty of a girl or ruin everything. You will find dozens of flying dresses for pregnancy in our catalogs, so your task is not to get confused and find your perfect outfit.
 
 ## What to focus on when choosing a dress?
@@ -34,6 +35,6 @@ If you want to get maternity photography in a flying dress, the cost will always
 
 ### How not to ruin your photo shoot?
 
-If you have to travel to another country for a photo shoot, you should no[t ](https://www.santorinidress.com/pregnancy-photoshoot)plan to shoot on the day of arrival and even the next. Given your "interesting position", you will not be able to predict how your body will react to the flight and the new climate. Instead, give yourself time to acclimatize, rest a bit and come to your senses. Remember that good health is half the success for beautiful shots. Maternity photography prices do not include accommodation, so choose a hotel in advance and book rooms for the dates you need.
+If you have to travel to another country for a photo shoot, you should not plan to shoot on the day of arrival and even the next. Given your "interesting position", you will not be able to predict how your body will react to the flight and the new climate. Instead, give yourself time to acclimatize, rest a bit and come to your senses. Remember that good health is half the success for beautiful shots. Maternity photography prices do not include accommodation, so choose a hotel in advance and book rooms for the dates you need.
 
 Also, don't delay making an appointment for a shoot, as it may turn out that [SantoriniDress](https://www.santorinidress.com/pregnancy-photoshoot) will not have a free photographer for the right day! Instead, write to us right now to find out the maternity photo pricing and clarify free dates in the selected location.
