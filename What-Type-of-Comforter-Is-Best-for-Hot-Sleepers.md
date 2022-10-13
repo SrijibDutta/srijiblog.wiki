@@ -4,7 +4,7 @@ You can get a better night's sleep by using comforters to regulate your body tem
 
 The following shell materials are usually used in luxury bedding:
 
-Linen: [Linen comforter sets](https://www.linensandhutch.com/collections/comforters&source=gmail-html&ust=1665544339467000&usg=AOvVaw0TQbL47GE0KbZFOJ7-oDYA) feel smooth, comfortable, and incredibly soft on your skin. They retain heat better than lighter blanket shells since they are also extremely substantial
+Linen: [Linen comforter sets](https://www.linensandhutch.com/collections/comforters) feel smooth, comfortable, and incredibly soft on your skin. They retain heat better than lighter blanket shells since they are also extremely substantial
 
 Bamboo duvet covers: Extremely soft, breathable, and wrinkle-resistant are the qualities of this kind of fabric. It may, however, cost more than other kinds of shell materials. The anti-microbial properties of bamboo goods help to avoid smells and mildew.
 
