@@ -6,7 +6,7 @@ What do you see as soon as you first look at the boat? The color and texture of 
  
  PVC (or polyvinyl chloride) is a fabric from the thermoplastic materials that is used in inflatable boats. This material has enough strength and has a high abrasion resistance. It is often used for non-professional and lower priced mass market boats. One of the main disadvantages of PVC is medium UV and temperature resistance, that`s why it can`t be used for boats in warm climate for many years. Neertheless, PVC manufacturing is lightweight and economical, but harmful to the environment.
  Hypalon is a durable fabric, resistant to weather and chemicals and easy to repair. This unique material was created and patented in 50s by the company DuPont. Its peculiarity was high resistance and prolonged lifetime. This company doesn`t exist anymore, but production technology was adopted by other manufacturers. There is a great variety of companies now that produce hypalon.
- 
+ ![](https://ci3.googleusercontent.com/proxy/GrPX1A-fJX6JHpmVbJ_3C5GUG1J7IH2vNLXujVdJx7cinMTC6tAsn7fErIUMSW6_iAIE2_zhDud5LC_VGGBha8guyL98ytp7SFOfrAUPxL9JR23Cjs0Y061r3WjoPg_4vH8z1_7CqDRvQE6bYY9oBg=s0-d-e1-ft#https://agilis-jettenders.com/wp-content/uploads/2023/03/hipalon-orca_2022-06-13_12-16-29.jpg)
  Among different manufacturers Agilis chooses ORCA® and here are some reasons for this:
 - their fabric is designed for professional or leisure [inflatable boats](https://agilis-jettenders.com/) to be used on the water and permanently exposed to sun, sea and salt;
 - it is available in more than 30 colors and 4 surface finishings;
