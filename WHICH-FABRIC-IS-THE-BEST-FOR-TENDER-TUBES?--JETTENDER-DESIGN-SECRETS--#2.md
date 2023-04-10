@@ -1,4 +1,4 @@
-The series of articles on jet tender design details by Agilis
+# The series of articles on jet tender design details by Agilis
 What do you see as soon as you first look at the boat? The color and texture of tubes are one of the first things to catch the eye. Thus, we will find out together which material of tubes is the best for [jet tenders](https://agilis-jettenders.com/).
  PVC and Hypalon are the most popular materials for inflatable boats. Both of them have their own advantages, but they also have the significant differences. Let`s find out.
 
