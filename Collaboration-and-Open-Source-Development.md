@@ -1,4 +1,5 @@
 ![](https://ci3.googleusercontent.com/proxy/AcoQjagOyGI6wMnCQKeXlB6u0aOjS5TbqxljGL7xc71TsSVRVUd0pVKtJQz_iRNOP4uae1s7YGGXP5vIVxb8bKu7GYXXVBxUaQjTww=s0-d-e1-ft#https://www.broadage.com/Uploads/soccer-formations_1.webp)
+
 One of the key impacts that GitHub has had on the football community is in the area of collaboration and open-source development. With GitHub, it is easier than ever for developers and football fans to collaborate on projects related to the sport. For example, the Football Club Data Analytics project is a collaborative effort that uses GitHub to bring together data scientists and football fans to analyze football data. The project has over 150 contributors and has led to the development of new analysis tools and visualizations.
 
 Another example of collaboration on GitHub is the Open Football project. The project is an open-source initiative that aims to create a comprehensive and free database of football-related data, including match data, player data, and team data. The project is hosted on GitHub and encourages contributions from developers and football fans around the world.
