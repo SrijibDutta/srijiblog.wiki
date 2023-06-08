@@ -30,6 +30,6 @@ AI Art Generator transcends conventional imagery and embraces abstract art. By p
 
 Users can now also create mythical and magical creatures and fantasy worlds by providing vivid descriptions or references. Generator algorithms translate these prompts into visually compelling creatures with intricate details, unique characteristics, and an aura of enchantment. Whether it's majestic dragons, ethereal unicorns, or mystical fairies, AI Art Generator brings these mythical creatures to life.
 
-https://www.crazyspeedtech.com/wp-content/uploads/2023/06/2023-05-26_14-24-43.png
+![](https://www.crazyspeedtech.com/wp-content/uploads/2023/06/2023-05-26_14-24-43.png)
 
 AI Art Generator represents a fusion of human creativity and artificial intelligence. Don't be a stranger to the world of modern technologies and embark on a journey of limitless imagination with IMG Converter.
