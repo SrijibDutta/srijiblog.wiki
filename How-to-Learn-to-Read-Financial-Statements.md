@@ -9,18 +9,27 @@ For example, companies often do not have a mechanism for closing a period: an ac
 ## Understand basic financial concepts
 
 To learn how to read reports, you need to remember the basic terms. For example:
+
 ●	Accounts receivable show how much money a company owes to its counterparties.
+
 ●	Accounts payable, on the contrary, reflect how much a company owes to its counterparties.
+
 ●	Revenue is the money that the company received as a result of its main activities (products sold, services provided).
+
 ●	Income — all receipts of funds, including revenue, interest on deposits, fines collected, etc.
+
 ●	Gross profit is income for a certain period minus cost.
+
 ●	Net profit is the difference between the company's income and all expenses (production and period expenses), as well as deducting income tax. In addition, net income is the difference between profit before tax and income tax.
 
 ## Get Started with Three Basic Reports
 
 There are three main financial reports — the business has not yet come up with anything simpler and more efficient:
+
 ●	A Balance Sheet (BS) records the financial condition of the company. It displays the assets (what the business owns), liabilities (what funds are received from), and the capital of the organization.
+
 ●	The profit and loss statement (Profit and Loss, P&L, IS) shows how much the company has earned over a certain period. Displays the net profit, type, volume, and channels of receipt of revenue, as well as the operating expenses of the business.
+
 ●	The [cash flow report](https://online.hbs.edu/blog/post/how-to-read-a-cash-flow-statement) (Cash Flow, CF) captures the movement of money and helps to monitor liquidity — to understand how much the company has spent and for what, how much money will be needed for different needs, and where (from which account) they can be taken.
 
 ## Master financial reporting to the level required for your position
