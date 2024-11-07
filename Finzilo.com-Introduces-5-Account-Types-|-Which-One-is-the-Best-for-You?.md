@@ -3,8 +3,10 @@ Finzilo.com Account Types | From Basic to VIP (Which One Fits Your Trading Style
 Operating in a dynamically changing trading environment, Finzilo.com stands out with its [multi-account options](https://finzilo.com/account-types/), intended to cope with different experience levels and various investment needs.
 
 Whichever account option it may be, different features and benefits are to be expected from each. Hence, choosing the right one would probably depend on what exactly every potential trader is after. The five account options that Finzilo offers to its traders include Basic, Silver, Gold, Platinum, and VIP.
+
+![https://www.crazyspeedtech.com/wp-content/uploads/2024/11/Untitled.png](https://www.crazyspeedtech.com/wp-content/uploads/2024/11/Untitled.png)
  
-## 1. Basic Account 
+## 1. Basic Account ⚫
 
 Minimum Deposit: $250
 
