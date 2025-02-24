@@ -39,7 +39,7 @@ Yet, conservative traders and beginners may choose lower leverage levels to miti
 
 ## Risk Management Steps While Trading with High Leverage
 
-While higher leverage can be an opportunity, it can also allow for quite the disciplined approach towards risk management. FXSI offers a plethora of risks management tools and educational materials to ensure thorough moderation when using the equation of leverage. Here are some core insights to take into consideration:
+While higher leverage can be an opportunity, it can also allow for quite the disciplined approach towards risk management. FXSI offers a plethora of risks management tools and [educational materials](https://fxsi.com/company/blog/) to ensure thorough moderation when using the equation of leverage. Here are some core insights to take into consideration:
 
 ## Set Stop-Loss Orders
 
