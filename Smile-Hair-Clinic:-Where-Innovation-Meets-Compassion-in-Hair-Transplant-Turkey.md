@@ -22,7 +22,7 @@ The combination of medical excellence and hospitality has made [hair transplant 
 
 ## Smile Hair Clinic: A Trusted Name in Hair Restoration
 
-[https://www.crazyspeedtech.com/wp-content/uploads/2025/05/syfgsdygfasdhd-1.png](https://www.crazyspeedtech.com/wp-content/uploads/2025/05/syfgsdygfasdhd-1.png)
+![https://www.crazyspeedtech.com/wp-content/uploads/2025/05/syfgsdygfasdhd-1.png](https://www.crazyspeedtech.com/wp-content/uploads/2025/05/syfgsdygfasdhd-1.png)
  
  
 Founded by Dr. Mehmet Erdoğan and Dr. Gökay Bilgin, Smile Hair Clinic has set a gold standard for professionalism, ethics, and patient satisfaction. Both founders have deep expertise in modern hair transplant techniques, and they have cultivated a team that shares their patient-first philosophy.
@@ -30,7 +30,7 @@ Founded by Dr. Mehmet Erdoğan and Dr. Gökay Bilgin, Smile Hair Clinic has set 
 With thousands of successful surgeries performed and patients from more than 80 countries, Smile Hair Clinic is more than just a clinic—it’s a destination for transformation.
 
 ## What Makes Smile Hair Clinic Different?
-[https://www.crazyspeedtech.com/wp-content/uploads/2025/05/Untitled-3.png](https://www.crazyspeedtech.com/wp-content/uploads/2025/05/Untitled-3.png)
+![https://www.crazyspeedtech.com/wp-content/uploads/2025/05/Untitled-3.png](https://www.crazyspeedtech.com/wp-content/uploads/2025/05/Untitled-3.png)
  
  
 ### 1. Doctor-Led Treatments
