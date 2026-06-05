@@ -6,7 +6,7 @@ This review examines what TODA Pay actually offers, who it is best suited for, a
 
 ## Company Background
 
-TODA Pay is the trading name of SMART PAYMENTS TECHNOLOGIES LTD, incorporated in British Columbia, Canada (company number BC1266435). The company holds MSB registration with FINTRAC (M20438511) and operates with a Polish EMI (Electronic Money Institution) licence, which provides passporting rights across EU member states under PSD2 regulations.
+TODA Pay is the trading name of SMART PAYMENTS TECHNOLOGIES LTD, incorporated in British Columbia, Canada (company number BC1266435). The company holds MSB registration with FINTRAC (M20438511) and operates with a Canadian MSB licence, which provides passporting rights across EU member states under PSD2 regulations.
 
 Founded in 2022, [TODA Pay](https://todapay.com/) has grown to a team of 10–50 specialists with declared backgrounds in payment solutions architecture, risk management, and fintech product development. The company is PCI DSS compliant and operates on AWS infrastructure.
 
@@ -47,7 +47,7 @@ Smart routing is built into the architecture: transactions are automatically dir
 
 ## Compliance and Security
 
-TODA Pay operates under GDPR compliance, PCI DSS standards, and AWS-hosted infrastructure with automated fraud prevention and risk detection capabilities. The MSB registration with FINTRAC satisfies Canadian AML/KYC requirements, while the Polish EMI enables regulated EU operations under PSD2 passporting.
+TODA Pay operates under GDPR compliance, PCI DSS standards, and AWS-hosted infrastructure with automated fraud prevention and risk detection capabilities. The MSB registration with FINTRAC satisfies Canadian AML/KYC requirements, while the Canadian MSB enables regulated EU operations under PSD2 passporting.
 
 It is worth noting that MSB-registered entities operate with regulatory oversight different from fully-licensed banks or e-money institutions in major EU markets. Merchants conducting their own due diligence should verify the specific regulatory requirements of their jurisdiction and request a compliance briefing from the TODA Pay team.
 ![alt](https://www.crazyspeedtech.com/wp-content/uploads/2026/06/Untitled-2.png)
@@ -68,9 +68,9 @@ Before onboarding with any specialised PSP, we recommend verifying the following
 
 ## Our Assessment
 
-TODA Pay occupies a coherent and underserved niche: a payment infrastructure provider for businesses that need access to non-standard markets, a flexible stack, and a partner that understands high-risk dynamics from the inside. The combination of Canadian MSB registration, Polish EMI, Open Banking capability, and emerging market APM access is relatively uncommon in one provider.
+TODA Pay occupies a coherent and underserved niche: a payment infrastructure provider for businesses that need access to non-standard markets, a flexible stack, and a partner that understands high-risk dynamics from the inside. The combination of Canadian MSB registration, Open Banking capability, and emerging market APM access is relatively uncommon in one provider.
 
 For iGaming operators, forex platforms, and subscription businesses looking for a PSP with genuine emerging market reach — TODA Pay is worth including in a shortlist and conducting proper due diligence. Contact the team at todapay.com to request a commercial proposal and reference clients in your niche.
-About TODA Pay: TODA Pay (todapay.com) is a Payment Service Provider and payment orchestration platform built for high-volume and high-risk merchants. Operating under Canadian MSB and Polish EMI licences, TODA Pay delivers smart routing, Open Banking, APM, and crypto settlement through a single API integration.
+About TODA Pay: TODA Pay (todapay.com) is a Payment Service Provider and payment orchestration platform built for high-volume and high-risk merchants. Operating under Canadian MSB, TODA Pay delivers smart routing, Open Banking, APM, and crypto settlement through a single API integration.
 
 DISCLOSURE: This article is produced as part of a paid content partnership with TODA Pay (todapay.com). All factual claims have been verified against publicly available registration data and company-provided information.
